@@ -32,8 +32,12 @@ __pycache__/
 *.lot
 
 # Build / export artifacts
+.overleaf/
 overleaf_upload.zip
 *.zip
+*.pdf
+*.tex
+*.bib
 
 # Machine-local resource probe
 .scenario_resources.json
